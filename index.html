@@ -4,50 +4,258 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HarpZone: Airsoft Topluluğu</title>
-<meta name="description" content="Airsoft oyuncuları için sahalar, maçlar, takımlar ve canlı harita.">
+<meta name="description" content="Airsoft oyuncuları için canlı takım haritası, Telsiz, ikinci el Pazar, maç ve etkinlik bulma, sahalar ve mağaza fiyatları tek uygulamada.">
+<meta name="theme-color" content="#0b0d0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HarpZone: Airsoft Topluluğu">
+<meta property="og:description" content="Sahada takımın, cebinde HarpZone. Canlı harita, Telsiz, Pazar, maçlar ve sahalar.">
+<meta property="og:image" content="https://airsoftapp.github.io/img/og.jpg">
+<meta property="og:url" content="https://airsoftapp.github.io/">
+<link rel="alternate" hreflang="en" href="https://airsoftapp.github.io/en.html">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="landing.css">
 </head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="index.html">
-      <svg viewBox="0 0 96 84" aria-hidden="true"><path d="M48 4 L92 80 H4 Z" fill="currentColor"/><path d="M48 38 L64 80 H32 Z" fill="var(--bg)"/></svg>
-      HarpZone
-    </a>
-    <nav class="lang"><a href="#en" hreflang="en">English</a></nav>
-  </header>
+<body class="landing">
 
-  <h1>Sahaya çıkmaya hazır mısın?</h1>
-  <p class="muted">Airsoft oyuncuları için mobil uygulama. Şu an test aşamasında; mağazalarda henüz yok.</p>
-
-  <div class="card">
-    <ul>
-      <li><strong>Sahalar ve maçlar:</strong> bölgendeki sahaları ve oyunları bul.</li>
-      <li><strong>Takımlar:</strong> takımını kur, arkadaşlarını ekle.</li>
-      <li><strong>Canlı harita:</strong> maç sırasında takım arkadaşlarını ve işaretleri haritada gör
-        (konum paylaşımı isteğe bağlıdır).</li>
-      <li><strong>Ekipman:</strong> airsoft replikalarının mağaza fiyatlarını karşılaştır.</li>
-    </ul>
+<header class="nav">
+  <div class="shell">
+    <a class="logo" href="#top"><img src="img/logo.webp" alt="" width="46" height="40">HARPZONE</a>
+    <nav class="nav-links">
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#goruntuler">Görüntüler</a>
+      <a href="#sss">SSS</a>
+      <a class="keep" href="en.html" hreflang="en">English</a>
+    </nav>
   </div>
+</header>
 
-  <div class="links">
-    <a class="btn" href="gizlilik.html">Gizlilik Politikası</a>
-    <a class="btn ghost" href="kosullar.html">Kullanım Koşulları</a>
-    <a class="btn ghost" href="gizlilik.html#hesap-silme">Hesap silme</a>
+<main id="top">
+  <section class="hero">
+    <div class="shell">
+      <div>
+        <p class="kicker">Airsoft · Takım · Gelişim</p>
+        <h1>Sahada takımın,<br><em>cebinde HarpZone.</em></h1>
+        <p class="lead">Airsoft oyuncuları için tek uygulama: takımını canlı haritada gör, Telsiz’den konuş,
+          ikinci el ekipmanını Pazar’da sat, sahaları ve oyunları bul, mağaza fiyatlarını karşılaştır.</p>
+        <div class="actions">
+          <a class="btn" href="#tanitim">Tanıtımı izle</a>
+          <a class="btn ghost" href="#ozellikler">Özellikleri gör</a>
+        </div>
+        <span class="status">Test aşamasında · Mağazalarda yakında</span>
+      </div>
+      <div class="phone"><img src="img/home.webp" alt="HarpZone ana sayfası: operatör kartı, menü ve önerilen operasyon" width="540" height="1200"></div>
+    </div>
+  </section>
+
+  <section id="tanitim">
+    <div class="shell">
+      <h2 class="section-title">27 saniyede HarpZone</h2>
+      <p class="section-lead">Ana sayfa, harita, Telsiz ve Pazar: uygulamanın temel parçaları kısa bir turda.</p>
+      <div class="video">
+        <video controls preload="none" playsinline poster="img/tanitim.jpg" width="1280" height="720">
+          <source src="img/tanitim.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section id="ozellikler">
+    <div class="shell">
+      <h2 class="section-title">Neler var?</h2>
+      <p class="section-lead">Sahaya çıkmadan önce, oyun sırasında ve oyundan sonra ihtiyaç duyduğun her şey.</p>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Canlı harita</span>
+          <h3>Takımını haritada gör</h3>
+          <p>Uydu haritasında takım arkadaşlarının yerini canlı izle. Konum paylaşımı tamamen senin elinde;
+            istediğin an kapatırsın.</p>
+          <ul>
+            <li>Düşman ve zırhlı araç işaretleri takımınla anında paylaşılır</li>
+            <li>Pusula, oyun alanı çemberi ve tam ekran harita</li>
+            <li>Canlı maçta yalnızca kendi tarafın seni görür</li>
+          </ul>
+        </div>
+        <div class="phone small"><img src="img/map.webp" alt="Harita: uydu görüntüsü, düşman ve zırhlı araç işaretleri" width="540" height="1200" loading="lazy"></div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <span class="tag">Telsiz</span>
+          <h3>Takımınla anında konuş</h3>
+          <p>Ülke kanalı, takım kanalı ve maç sırasında yalnızca kendi tarafının kanalı.</p>
+          <ul>
+            <li>Küfürler otomatik gizlenir</li>
+            <li>Rahatsız eden oyuncuyu engelle, mesajı şikâyet et</li>
+            <li>Bir oyuncunun adına dokun, oyuncu kartını ve silahlarını gör</li>
+          </ul>
+        </div>
+        <div class="phone small"><img src="img/radio.webp" alt="Telsiz: Türkiye genel kanalında mesajlar" width="540" height="1200" loading="lazy"></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Pazar</span>
+          <h3>İkinci el ekipmanını sat</h3>
+          <p>Replika, koruyucu, giyim ve taktik ekipman ilanları. Alıcılar sana telefonla veya WhatsApp’tan ulaşır.</p>
+          <ul>
+            <li>8 fotoğrafa kadar ilan, kategoriler ve fiyat sıralaması</li>
+            <li>İlan altında soru-cevap: herkes okur, satıcı cevaplar</li>
+            <li>Telefon numaran yalnızca üyelere görünür</li>
+          </ul>
+        </div>
+        <div class="phone small"><img src="img/market.webp" alt="Pazar: vitrin ve son ilanlar" width="540" height="1200" loading="lazy"></div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <span class="tag">Maçlar ve sahalar</span>
+          <h3>Oyunu bul, sahaya çık</h3>
+          <p>Sahaların yeri, türü ve Google’daki bilgileri; yaklaşan oyunlar ve oyuncuların eklediği etkinlikler.</p>
+          <ul>
+            <li>Sahana etkinlik ekle; yönetici onayından sonra herkes görür</li>
+            <li>Uygulama içinde 2–3 taraflı canlı maç aç, tarafını seç</li>
+            <li>Maç yaklaşınca ve başlayınca bildirim</li>
+          </ul>
+        </div>
+        <div class="phone small"><img src="img/fields.webp" alt="Sahalar: Türkiye’deki airsoft sahaları listesi" width="540" height="1200" loading="lazy"></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Ekipman</span>
+          <h3>Fiyatları karşılaştır</h3>
+          <p>Türkiye’deki airsoft mağazalarının tüfek ve tabanca fiyatları tek yerde. Kendi silahını envanterine ekle.</p>
+          <ul>
+            <li>Mağaza mağaza fiyat sayfası</li>
+            <li>Kendi silahının fotoğrafı ve üstünde aksesuar işaretleri</li>
+            <li>Oyuncu kartında silahlarını diğer oyunculara göster</li>
+          </ul>
+        </div>
+        <div class="phone small"><img src="img/gear.webp" alt="Silahım: aksesuar seçimi" width="540" height="1200" loading="lazy"></div>
+      </div>
+
+      <div class="grid" style="margin-top: 24px">
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>
+          <h4>Takımlar</h4>
+          <p>Takımını kur, kodla arkadaşlarını ekle; takım kanalı ve takım haritası birlikte gelir.</p>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.4 3.2 8.3 7.5 9.5 4.3-1.2 7.5-5.1 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Güvenlik</h4>
+          <p>FPS ve joule hesaplayıcı, saha limitleri ve oyun öncesi kontrol listesi.</p>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          <h4>Operatör kartı</h4>
+          <p>Çağrı adın, rolün, kamuflajın ve silahların; ana sayfada seni karşılayan kart.</p>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0v4a2 2 0 0 1-2 2h-1v-6h3M4 13v4a2 2 0 0 0 2 2h1v-6H4"/></svg>
+          <h4>Destek</h4>
+          <p>Sorun, öneri veya saha bilgisi hatasını uygulamanın içinden bildir; cevabı orada görürsün.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="goruntuler">
+    <div class="shell">
+      <h2 class="section-title">Ekran görüntüleri</h2>
+      <p class="section-lead">Yana kaydırarak bak.</p>
+      <div class="strip">
+        <figure><div class="phone small"><img src="img/home.webp" alt="Ana sayfa" width="540" height="1200" loading="lazy"></div><figcaption>Ana sayfa</figcaption></figure>
+        <figure><div class="phone small"><img src="img/map.webp" alt="Harita" width="540" height="1200" loading="lazy"></div><figcaption>Harita</figcaption></figure>
+        <figure><div class="phone small"><img src="img/radio.webp" alt="Telsiz" width="540" height="1200" loading="lazy"></div><figcaption>Telsiz</figcaption></figure>
+        <figure><div class="phone small"><img src="img/market.webp" alt="Pazar" width="540" height="1200" loading="lazy"></div><figcaption>Pazar</figcaption></figure>
+        <figure><div class="phone small"><img src="img/game.webp" alt="Oyun sayfası" width="540" height="1200" loading="lazy"></div><figcaption>Oyun</figcaption></figure>
+        <figure><div class="phone small"><img src="img/fields.webp" alt="Sahalar" width="540" height="1200" loading="lazy"></div><figcaption>Sahalar</figcaption></figure>
+        <figure><div class="phone small"><img src="img/gear.webp" alt="Silahım" width="540" height="1200" loading="lazy"></div><figcaption>Silahım</figcaption></figure>
+        <figure><div class="phone small"><img src="img/profile.webp" alt="Profil düzenleme" width="540" height="1200" loading="lazy"></div><figcaption>Profil</figcaption></figure>
+      </div>
+      <p class="note">Görüntülerdeki oyuncular, Telsiz mesajları ve Pazar ilanları örnek veridir.</p>
+    </div>
+  </section>
+
+  <section id="gizlilik">
+    <div class="shell">
+      <h2 class="section-title">Verilerin senin</h2>
+      <p class="section-lead">Konumunu ve numaranı kimin göreceğine sen karar verirsin.</p>
+      <div class="grid">
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <h4>Konum isteğe bağlı</h4>
+          <p>Varsayılan olarak kapalı. Açınca yalnızca son konumun tutulur; kapatınca silinir.</p>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <h4>Numaran korunur</h4>
+          <p>Telefonun üye olmayanlara gösterilmez; sorularda ve cevaplarda numara ve link otomatik gizlenir.</p>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>
+          <h4>Takip yok</h4>
+          <p>Reklam ağı, kullanım analizi veya izleme aracı yok. Verilerini satmayız.</p>
+        </div>
+        <div class="tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+          <h4>Tek dokunuşla sil</h4>
+          <p>Hesabını ve tüm verilerini uygulamanın içinden kalıcı olarak silebilirsin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sss">
+    <div class="shell faq">
+      <h2 class="section-title">Sık sorulanlar</h2>
+      <details>
+        <summary>HarpZone’u nereden indirebilirim?</summary>
+        <p>Uygulama şu an test aşamasında. Mağazalarda yayınlandığında indirme bağlantıları bu sayfada olacak.</p>
+      </details>
+      <details>
+        <summary>Ücretli mi?</summary>
+        <p>Uygulama ücretsiz indirilir. İleride bazı ek özellikler ücretli olabilir; böyle bir durumda fiyatı ve koşulları mağazada açıkça görürsün.</p>
+      </details>
+      <details>
+        <summary>Üye olmadan kullanabilir miyim?</summary>
+        <p>Evet, göz atabilirsin: sahalar, oyunlar, takımlar, Ekipman fiyatları ve Pazar ilanları açık. Harita, Telsiz, maçlar, ilan vermek ve satıcıya ulaşmak için ücretsiz üyelik gerekir (e-posta veya Google ile).</p>
+      </details>
+      <details>
+        <summary>Kimler kullanabilir?</summary>
+        <p>18 yaş ve üzeri herkes. Uygulama her ülkede açılır; saha ve mağaza bilgileri şimdilik ağırlıklı olarak Türkiye için.</p>
+      </details>
+      <details>
+        <summary>Pazar’da alışverişi HarpZone mu yapıyor?</summary>
+        <p>Hayır. Alıcı ve satıcı birbirine telefonla veya WhatsApp’tan ulaşır; ödeme uygulama üzerinden yapılmaz. Ürünü görmeden ödeme yapma, kapora gönderme. Gerçek silah ve mühimmat satışı yasaktır.</p>
+      </details>
+      <details>
+        <summary>Sahamın bilgisi yanlış, nasıl düzelttiririm?</summary>
+        <p>Sahanın sayfasındaki “Hata bildir” ile ya da <a href="mailto:airsoftapptr@gmail.com">airsoftapptr@gmail.com</a> adresine yazarak.</p>
+      </details>
+      <details>
+        <summary>Hesabımı nasıl silerim?</summary>
+        <p>Uygulamada Profil → Hesap ve Ayarlar → Hesap ve güvenlik → Hesabımı sil. Uygulamaya erişemiyorsan <a href="gizlilik.html#hesap-silme">buradaki adımları</a> izle.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <a class="logo" href="#top"><img src="img/logo.webp" alt="" width="46" height="40">HARPZONE</a>
+    <span class="spacer"></span>
+    <a href="gizlilik.html">Gizlilik Politikası</a>
+    <a href="kosullar.html">Kullanım Koşulları</a>
+    <a href="gizlilik.html#hesap-silme">Hesap silme</a>
+    <a href="mailto:airsoftapptr@gmail.com">airsoftapptr@gmail.com</a>
+    <a href="en.html" hreflang="en">English</a>
+    <p class="fine">HarpZone: Airsoft Topluluğu · AirsoftApptr. Ürün ve marka adları sahiplerine aittir.</p>
   </div>
+</footer>
 
-  <h2 id="en">English</h2>
-  <p>A mobile app for airsoft players: fields and games near you, teams, a live team map during matches
-  (location sharing is optional) and replica prices. Currently in testing; not yet in the app stores.</p>
-  <div class="links">
-    <a class="btn" href="privacy.html">Privacy Policy</a>
-    <a class="btn ghost" href="terms.html">Terms of Use</a>
-    <a class="btn ghost" href="privacy.html#delete-account">Delete account</a>
-  </div>
-
-  <footer>
-    İletişim / Contact: <a href="mailto:airsoftapptr@gmail.com">airsoftapptr@gmail.com</a>
-  </footer>
-</div>
 </body>
 </html>
